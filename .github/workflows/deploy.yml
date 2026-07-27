@@ -14,8 +14,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # Checked out under a directory named after the theme so that
+      # `--themesDir ../..` resolves `theme = 'hugo-bearblog'`.
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+        with:
+          path: hugo-bearblog
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
@@ -24,10 +28,11 @@ jobs:
           extended: true
 
       - name: Build site
+        working-directory: hugo-bearblog
         run: hugo --source ./exampleSite --themesDir ../.. --minify
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./exampleSite/public
+          publish_dir: ./hugo-bearblog/exampleSite/public
