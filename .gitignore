@@ -1,3 +1,7 @@
 node_modules
 public/
 .hugo_build.lock
+
+# Local-only symlink so `hugo server --source exampleSite` resolves the theme.
+# CI does this with `--themesDir ../..` instead.
+exampleSite/themes/
