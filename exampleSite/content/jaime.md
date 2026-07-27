@@ -12,13 +12,17 @@ I’m a Computer Engineer passionate about backend, software architecture, AI, d
 ## Skills
 - SQL, MongoDB, REST APIs, ETL
 - HTML, CSS, JavaScript, Node.js, Django, Python
-- C++, Java, .NET, Flutter, React Native
+- C#, Java, .NET, Flutter, React Native
 - RPA (Selenium + Python), AI, RAG
 - Cloud: Google Cloud Platform, Microsoft Azure
 - Power BI, Blockchain (Solidity, Hardhat)
 
 ## Professional Experience
-### Software Engineer – Congelados de Navarra · Navarra (04/2024–Present)
+### Semi Senior Software Engineer – Grupo Pronet · Zaragoza (04/2024–01/2026)
+- Leading company-wide adoption of generative AI by building skills, agents, workflows, and documentation to automate AI-driven software development, while supporting product and cross-functional teams.
+- .NET developer on a SCRUM team, customizing a proprietary ERP (iECS) to meet the needs of a multi-brand gas trading company, using C#, Azure DevOps, SQL Server, and SSIS.
+
+### Software Engineer – Congelados de Navarra · Navarra (04/2024–01/2026)
 - Led process optimization through RPA (Selenium + Python) and full-stack development with Flutter, Django, .NET, SQL Server, Oracle, and MES systems.
 - Reduced licensing costs by €12,000 and improved efficiency by 4× by delivering an in-house RPA solution with AI and RAG integration.
 
@@ -30,6 +34,7 @@ I’m a Computer Engineer passionate about backend, software architecture, AI, d
 - BSc in Computer Engineering, Universidad de Zaragoza (2019–2024), specialization in Information Systems.
 
 ## Certifications
+- Developing web applications with Blazor and .NET 10 (campusMVP, 2026)
 - Modern Software Architecture: DDD, Events, Microservices (Udemy, 2025)
 - SOLID principles and Clean Code. Write quality code. (Udemy, 2025)
 - Cambridge B2 English Certificate (2023)
