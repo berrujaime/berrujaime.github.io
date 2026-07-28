@@ -18,7 +18,7 @@ I’m a Computer Engineer passionate about backend, software architecture, AI, d
 - Power BI, Blockchain (Solidity, Hardhat)
 
 ## Professional Experience
-### Semi Senior Software Engineer – Grupo Pronet · Zaragoza (04/2024–01/2026)
+### Semi Senior Software Engineer – Grupo Pronet · Zaragoza (01/2026-Present)
 - Leading company-wide adoption of generative AI by building skills, agents, workflows, and documentation to automate AI-driven software development, while supporting product and cross-functional teams.
 - .NET developer on a SCRUM team, customizing a proprietary ERP (iECS) to meet the needs of a multi-brand gas trading company, using C#, Azure DevOps, SQL Server, and SSIS.
 
